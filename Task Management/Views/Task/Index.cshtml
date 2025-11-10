@@ -7,7 +7,7 @@
 <h1>Index</h1>
 
 <p>
-    <a asp-action="Create">Create New</a>
+    <a asp-action="Create" class="btn btn-success">Create New</a>
 </p>
 <table class="table">
     <thead>
@@ -33,11 +33,11 @@
             <td>
                 @Html.DisplayFor(modelItem => item.Title)
             </td>
+                <td>
+                    <i class="bi @(item.IsCompleted ? "bi-check-circle-fill text-success" : "bi-x-circle-fill text-danger")"></i>
+                </td>
             <td>
-                @Html.DisplayFor(modelItem => item.IsCompleted)
-            </td>
-            <td>
-                @Html.ActionLink("Edit", "Edit", new { id=item.Id }) |
+                 @Html.ActionLink("Edit", "Edit", new { id=item.Id }) |
                     @Html.ActionLink("Details", "Details", new { id = item.Id}) |
                     @Html.ActionLink("Delete", "Delete", new { id = item.Id })
             </td>

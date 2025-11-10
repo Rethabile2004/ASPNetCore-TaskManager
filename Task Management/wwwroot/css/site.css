@@ -19,4 +19,12 @@ html {
 
 body {
   margin-bottom: 60px;
+  background-color:#f0f0f0;
+}
+
+footer{
+    position:fixed;
+    display:flex;
+    bottom:0;
+    align-items:center
 }
