@@ -1,4 +1,9 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿//
+//  Rethabile Eric Siase
+//  Github: https://github.com/Rethabile2004
+//
+
+using Microsoft.EntityFrameworkCore;
 namespace Task_Management.Data
 {
     public class AppDbContext:DbContext
